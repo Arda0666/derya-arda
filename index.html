@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Derya & Arda ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- VIDEO BACKGROUND -->
+    <video autoplay muted loop id="bg-video">
+        <source src="video/bg.mp4" type="video/mp4">
+    </video>
+
+    <div class="overlay"></div>
+
+    <!-- PASSWORD SCREEN -->
+    <div id="password-screen">
+
+        <div class="password-box">
+
+            <h1>Şifreyi Girin</h1>
+
+            <p>Bu alan sadece bir kisi icin...</p>
+
+            <input
+                type="password"
+                id="password-input"
+                placeholder="Sifreyi gir..."
+            >
+
+            <button onclick="checkPassword()">
+                Giris Yap
+            </button>
+
+            <p id="error-text"></p>
+
+        </div>
+
+    </div>
+
+    <!-- MAIN SITE -->
+    <div id="main-site">
+
+        <!-- HERO -->
+        <section class="hero">
+
+            <h1>Derya & Arda ❤️</h1>
+
+            <p>
+                06/06/2026 tarihini unutma❤️
+                <br>
+                Tekrar aynı şeyler olursa sülaleni sikerim❤️❤️❤️
+            </p>
+
+        </section>
+
+        <!-- LOVE TIMER -->
+        <section class="glass-card">
+
+            <h2>Birlikte Gecen Sure</h2>
+
+            <div id="love-counter"></div>
+
+        </section>
+
+        <!-- GALLERY -->
+        <section class="gallery-section">
+
+            <h2>Güzelim❤️</h2>
+
+            <div class="gallery">
+
+                <img src="img/foto1.jpg">
+                <img src="img/foto2.jpg">
+                <img src="img/foto3.jpg">
+                <img src="img/foto4.jpg">
+
+            </div>
+
+        </section>
+
+        <!-- LETTER -->
+        <section class="glass-card">
+
+            <h2>Sana Ozel</h2>
+
+            <p>
+                Seni seviyorum
+                Sütleride severim xd
+                Iyi ki varsın Derya ❤️
+            </p>
+
+        </section>
+
+        <!-- MUSIC -->
+        <section class="glass-card">
+
+            <h2>Bizim Sarkimiz</h2>
+
+            <p>Cesaretin varmı aşka?</p>
+
+            <audio controls autoplay loop>
+                <source src="music.mp3" type="audio/mp3">
+            </audio>
+
+        </section>
+
+        <!-- SURPRISE -->
+        <section class="glass-card">
+
+            <h2>Gizli Surpriz</h2>
+
+            <button onclick="showLove()">
+                Tikla ❤️
+            </button>
+
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

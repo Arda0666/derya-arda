@@ -1,0 +1,224 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:black;
+    color:white;
+    overflow-x:hidden;
+}
+
+/* VIDEO */
+
+#bg-video{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    z-index:-2;
+}
+
+.overlay{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,.65);
+    z-index:-1;
+}
+
+/* PASSWORD */
+
+#password-screen{
+    position:fixed;
+    width:100%;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    backdrop-filter:blur(12px);
+    z-index:999;
+}
+
+.password-box{
+    background:rgba(20,20,20,.75);
+    border:1px solid rgba(255,215,0,.3);
+    box-shadow:0 0 40px rgba(255,215,0,.2);
+    padding:50px;
+    border-radius:25px;
+    text-align:center;
+    width:400px;
+}
+
+.password-box h1{
+    color:gold;
+    margin-bottom:15px;
+    font-family:'Cinzel',serif;
+}
+
+.password-box p{
+    margin-bottom:20px;
+}
+
+.password-box input{
+    width:100%;
+    padding:15px;
+    border:none;
+    outline:none;
+    border-radius:15px;
+    margin-bottom:20px;
+    background:#111;
+    color:white;
+}
+
+.password-box button{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:15px;
+    background:gold;
+    color:black;
+    cursor:pointer;
+    font-weight:700;
+    transition:.3s;
+}
+
+.password-box button:hover{
+    transform:scale(1.05);
+}
+
+/* SITE */
+
+#main-site{
+    display:none;
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:70px;
+    color:gold;
+    text-shadow:0 0 30px gold;
+    font-family:'Cinzel',serif;
+}
+
+.hero p{
+    margin-top:20px;
+    font-size:22px;
+    max-width:700px;
+}
+
+.glass-card{
+    width:85%;
+    max-width:1000px;
+    margin:50px auto;
+    background:rgba(255,255,255,.06);
+    backdrop-filter:blur(12px);
+    border:1px solid rgba(255,215,0,.2);
+    border-radius:25px;
+    padding:50px;
+    text-align:center;
+    box-shadow:0 0 30px rgba(255,215,0,.15);
+}
+
+.glass-card h2{
+    color:gold;
+    margin-bottom:20px;
+    font-size:35px;
+}
+
+/* COUNTER */
+
+#love-counter{
+    font-size:35px;
+    color:gold;
+    font-weight:bold;
+}
+
+/* GALLERY */
+
+.gallery-section{
+    text-align:center;
+    padding:80px 20px;
+}
+
+.gallery-section h2{
+    font-size:40px;
+    margin-bottom:30px;
+    color:gold;
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    width:85%;
+    margin:auto;
+}
+
+.gallery img{
+    width:100%;
+    border-radius:20px;
+    height:350px;
+    object-fit:cover;
+    transition:.4s;
+    border:2px solid rgba(255,215,0,.2);
+}
+
+.gallery img:hover{
+    transform:scale(1.05);
+}
+
+/* BUTTON */
+
+button{
+    padding:15px 40px;
+    border:none;
+    border-radius:15px;
+    background:gold;
+    color:black;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:45px;
+}
+
+.hero p{
+    font-size:18px;
+}
+
+.password-box{
+    width:90%;
+}
+
+.glass-card{
+    width:92%;
+    padding:30px;
+}
+
+}
